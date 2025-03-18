@@ -105,14 +105,14 @@ Medical Endorsement Strategy: We’ll experiment with a strategy to secure endor
 Risk Table:
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-16edbee8-7fff-abe0-9eb6-2d511707e47f"><div dir="ltr" style="margin-left:0pt;" align="left">
-Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk
+Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk | Violation of rights
 -- | -- | -- | --
-Customer | Low | High | Mid
-Company | High | Low | Mid
-Doctor | Mid | Low | Mid
-Healthcare Provider | Mid | Mid | High
-Advocacy Organizations | Low | Low | High
-Violation of rights | high| Low| Mid| Low| Low
+Customer | Low | High | Mid| High
+Company | High | Low | Mid | Low
+Doctor | Mid | Low | Mid | Mid
+Healthcare Provider | Mid | Mid | High | Low
+Advocacy Organizations | Low | Low | High | Low
+ 
 </div></b>
 
 
