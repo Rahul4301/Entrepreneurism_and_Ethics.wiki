@@ -112,7 +112,7 @@ Company | High | Low | Mid
 Doctor | Mid | Low | Mid
 Healthcare Provider | Mid | Mid | High
 Advocacy Organizations | Low | Low | High
-
+Violation of rights | high| Low| Mid| Low| Low
 </div></b>
 
 
