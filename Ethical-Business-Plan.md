@@ -41,37 +41,16 @@ To maintain the security and effectiveness of our platform, cybersecurity expert
 
 Risk Table
 
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-7b83421f-7fff-7a67-a9f6-975a356e09c2"><div dir="ltr" style="margin-left:0pt;" align="left">
+Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk | Violation of Rights
+-- | -- | -- | -- | --
+User | Low | High | Medium | High
+Company (Glucotrack) | High | Low | Medium | Low
+Healthcare Provider | Medium | Low | Medium | Low
+Technology Partners | Medium | Low | Low | Low
+Investors | Low | Low | Low | High
 
-Stakeholder
-Financial Risk
-Privacy Risk
-Conflicting Interest Risk
-Violation of Rights
-User
-Low
-High
-Medium
-High
-Company (Glucotrack)
-High
-Low
-Medium
-Low
-Healthcare Provider
-Medium
-Low
-Medium
-Low
-Technology Partners
-Medium
-Low
-Low
-Low
-Investors
-Low
-Low
-Low
-High
+</div></b>
 
 Explanation of Risks:
 User: The financial risk for users is low, as the app aims to provide cost-effective solutions for health tracking. However, privacy risk is high due to the sensitivity of health data; any breach could expose users to risks such as identity theft or unauthorized use of medical information. The conflict of interest risk is medium because users may question whether recommendations made by the app are influenced by corporate partnerships rather than their best interests. The violation of rights risk is high, as biased algorithms or improper data handling could result in unfair treatment or misguidance, disproportionately affecting certain demographic groups.
@@ -95,32 +74,15 @@ To achieve these goals, we’ll experiment with the following strategies:
 We’ll experiment with adding gamified elements to the app, like earning rewards or badges for logging in everyday. This might motivate users to stay engaged and make using the app more fun. We’ll test different types of push notifications, such as reminders to log glucose levels or tips for staying healthy via SMS/ Email list. We’ll experiment with how often we send notifications and what kinds of messages get the best responses with surveys. We’ll also test different algorithms for personalizing the app’s advice. The goal is to make sure that the recommendations users receive feel like they were specifically designed for their unique needs.
 Risk Table:
 
-Risk Table
-Stakeholders
-Financial risk
-Privacy Risk
-Conflicting interest risk.
-Violation of rights.
-Patients
-Low
-High
-Low
-High
-Doctors
-Low
-Mid
-Mid
-Mid
-Developers
-Mid
-Low
-Low
-Low
-Healthcare Providers
-High
-Mid
-High
-Low
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-da04372a-7fff-b93e-9154-332dc7b5b890"><div dir="ltr" style="margin-left:0pt;" align="left">
+Stakeholders | Financial risk | Privacy Risk | Conflicting interest risk. | Violation of rights.
+-- | -- | -- | -- | --
+Patients | Low | High | Low | High
+Doctors | Low | Mid | Mid | Mid
+Developers | Mid | Low | Low | Low
+Healthcare Providers | High | Mid | High | Low
+
+</div></b>
 
 
 Patients: Patients have low financial risk, since they are not directly responsible for costs. However, they should be vigilant regarding high privacy risks due to the confidential nature of their health information. Conflicting interests pose a low risk for patients, since the prime interest of theirs is better health outcomes. Although, there is a high risk of rights violation if data abuse or bias inflicts harm.
@@ -147,30 +109,18 @@ Joint Awareness Campaigns with Advocacy Groups: We will test joint awareness cam
 Medical Endorsement Strategy: We’ll experiment with a strategy to secure endorsements from medical professionals, such as reaching out to influential diabetes researchers or prominent doctors who specialize in the condition.
 
 
-Stakeholder
-Financial Risk
-Privacy Risk
-Conflicting Interest Risk
-Customer
-Low
-High
-Mid
-Company
-High
-Low
-Mid
-Doctor
-Mid
-Low
-Mid
-Healthcare Provider
-Mid
-Mid
-High
-Advocacy Organizations
-Low
-Low
-High
+Risk Table:
+
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-16edbee8-7fff-abe0-9eb6-2d511707e47f"><div dir="ltr" style="margin-left:0pt;" align="left">
+Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk
+-- | -- | -- | --
+Customer | Low | High | Mid
+Company | High | Low | Mid
+Doctor | Mid | Low | Mid
+Healthcare Provider | Mid | Mid | High
+Advocacy Organizations | Low | Low | High
+
+</div></b>
 
 
 Ethical Impacts/Issues:
