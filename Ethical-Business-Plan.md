@@ -57,11 +57,11 @@ Investors | Low | Low | Low | High
 
 ## **OKR 2: Improve User Engagement and Retention**
 
-For GlucoTrack to succeed, it’s crucial that users don’t just download the app but also continue to use it regularly. Our objective will be to keep users engaged with the app and ensure they continue using it as part of their daily routine. We will focus on creating features that help users track their progress and make the app feel more personalized. Keeping users engaged will improve their health outcomes and help us build a community around GlucoTrack, leading to long-term success for us and them.
+1.C 2.1 For GlucoTrack to succeed, it’s crucial that users don’t just download the app but also continue to use it regularly. Our objective will be to keep users engaged with the app and ensure they continue using it as part of their daily routine. We will focus on creating features that help users track their progress and make the app feel more personalized. Keeping users engaged will improve their health outcomes and help us build a community around GlucoTrack, leading to long-term success for us and them.
 Key Results:
 We want 70% of users to be active on the app every day. We’ll track this by looking at how often users open the app, how many log in each day, and surveys to improve the app. 
 We plan to develop new personalization features that will make the app feel unique to each user. These features could include custom diet recommendations or light/dark mode for the display. 
-Metric(s) with Experimentation:
+1.C 2.2 Metric(s) with Experimentation:
 To achieve these goals, we’ll experiment with the following strategies:
 We’ll experiment with adding gamified elements to the app, like earning rewards or badges for logging in everyday. This might motivate users to stay engaged and make using the app more fun. We’ll test different types of push notifications, such as reminders to log glucose levels or tips for staying healthy via SMS/ Email list. We’ll experiment with how often we send notifications and what kinds of messages get the best responses with surveys. We’ll also test different algorithms for personalizing the app’s advice. The goal is to make sure that the recommendations users receive feel like they were specifically designed for their unique needs.
 
@@ -86,9 +86,9 @@ Developers: Developers face moderate financial risk due to potential liability f
 
 Healthcare Providers: Healthcare professionals are at higher financial risk because potential lawsuits or loss of patient trust can have severe consequences. Privacy risk is in the middle because they are in charge of sensitive patient data. Conflicting interests present a high risk if profit motives come at the cost of patient welfare. There is a moderate risk of infringement of rights if AI systems compromise set standards of patient care. 
 
-Ethical Impacts/Issues:
+1.C 2.2 Ethical Impacts/Issues:
 An ethical issue that could arise from this start up is the handling of patient’s data privacy and how patient informed consent is also required, especially from patients that do not understand their rights under laws like General Data Protection Regulations, Health Insurance Protection and Accountability Act, or Federal Computer Fraud and Abuse Act. However, restricting data may lead to poor experiences for patient’s/ healthcare providers as it could affect AI algorithms and health reports as seen In re: TikTok, Inc. Privacy Litigation, where ByteDance paid $92 million dollars in settlement for poor consent/privacy data practices. 
-Ethical Safeguards:
+1.C 2.3 Ethical Safeguards:
 To address the ethical challenges of patient data privacy and informed consent, this safeguard would emphasize clarity, accessibility, and data protection. We will simplify consent forms using plain language and multiple languages. These will outline data collection, usage, and patient rights under relevant laws like GDPR, HIPAA, and the Federal Computer Fraud and Abuse Act. We will hire cyber security experts to build advanced encrypted systems that will provide security for data and transmission. We will also allow patients to easily change, revoke, or review their consent preferences at any time through the app or through helpline. 
 
 ## **OKR 3: Expand Partnerships with Healthcare Providers and Diabetes Organizations**
