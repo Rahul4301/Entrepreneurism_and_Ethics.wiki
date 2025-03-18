@@ -89,7 +89,7 @@ An ethical issue that could arise from this start up is the handling of patientâ
 Ethical Safeguards:
 To address the ethical challenges of patient data privacy and informed consent, this safeguard would emphasize clarity, accessibility, and data protection. We will simplify consent forms using plain language and multiple languages. These will outline data collection, usage, and patient rights under relevant laws like GDPR, HIPAA, and the Federal Computer Fraud and Abuse Act. We will hire cyber security experts to build advanced encrypted systems that will provide security for data and transmission. We will also allow patients to easily change, revoke, or review their consent preferences at any time through the app or through helpline. 
 
-OKR 3: Expand Partnerships with Healthcare Providers and Diabetes Organizations
+## **OKR 3: Expand Partnerships with Healthcare Providers and Diabetes Organizations**
 Objective:
 To make a real impact on diabetes prevention and management, GlucoTrack will partner with healthcare providers, such as hospitals, clinics, and doctors, as well as diabetes organizations. These partnerships will help promote the app to more people and ensure it aligns with the latest medical guidelines and best practices for managing diabetes. Over the next 3 to 5 years, our objective is to establish meaningful partnerships that will not only grow the appâ€™s user base but also improve the credibility and effectiveness of the product.
 Key Results:
