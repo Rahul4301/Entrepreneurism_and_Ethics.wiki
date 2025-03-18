@@ -18,9 +18,10 @@ A few of the key questions for Glucotrack would be: Firstly, how can we ensure t
 
 
 ## 1.C. Strategy with Ethical Impacts AND Ethical Safeguards: 
-### OKR 1: Improve App Features and User Experience for Glucose Tracking
+### 1.C.1.1 OKR 1: Improve App Features and User Experience for Glucose Tracking
 Objective:
 By year five, we aim to increase our model’s accuracy to 90-95%. Key milestones toward this objective will involve refining our deep learning architectures, incorporating larger and more diverse datasets, and integrating multi-modal inputs to enhance diagnostic precision. Enhancements in transformer-based models will allow a more contextual understanding of patient history, while federated learning will enable training across decentralized medical institutions without compromising data privacy. For diabetes, the model will improve glucose variability predictions by incorporating continuous glucose monitoring (CGM) data, dietary habits, and genetic predisposition. In cardiovascular diagnostics, AI will utilize real-time ECG readings alongside patient demographics to identify subtle arrhythmic patterns or early-onset heart disease with greater precision. Additionally, explainability improvements in our AI system will foster trust among healthcare professionals by providing transparent reasoning behind each diagnosis, ensuring the model is both accurate and interpretable in clinical applications.
+### 1.C.1.2 Metric with experiment
 Key Results:
 Improve Glucose Data Accuracy: By the end of Year 1, we will improve the app’s glucose data tracking accuracy by 20%. We’ll work with healthcare professionals and conduct internal tests to make sure the data is as reliable as possible.
 Develop 5 New Features: We plan to develop at least 5 new features to improve user engagement and the app’s overall usefulness. These might include automatic glucose level analysis, personalized dietary suggestions, or reminders for important medical check-ups.
@@ -30,11 +31,12 @@ To achieve these goals, we will:
 Test New Features: We will experiment with adding new features, such as automatic glucose tracking based on user inputs and personalized diet tips. This will help us see which features are most popular and improve overall user experience.
 Beta Testing: We will release beta versions of the app to a smaller user base to get feedback on the app’s features, usability, and bugs. This will allow us to make quick improvements before releasing updates to the public.
 User Feedback Collection: We will actively collect feedback from users, through surveys and reviews, to understand how we can make the app better for them and meet their needs.
-Ethical Impacts/Issues:
+
+### 1.C.1.3 Ethical Impacts/Issues:
 Data Privacy: Since users will be inputting sensitive health data, we must ensure the app respects their privacy. We need to guarantee that all personal data is securely stored and never misused.
 Over-Dependence on Technology: Some users might become overly reliant on the app, which could affect their ability to manage their health independently. We need to balance tech-based monitoring with traditional healthcare methods to ensure users don’t depend entirely on the app for medical decisions.
-Ethical Safeguards:
 
+### 1.C.1.4 Ethical Safeguards:
 Safeguards to mitigate ethical risk for OKR 2 will include implementing robust data protection measures and ensuring that user education is a priority. We will employ end-to-end encryption to secure user data, making it accessible only to authorized individuals. Additionally, a clear and transparent privacy policy will be provided, ensuring users understand how their data is being collected, stored, and used. Regular audits and compliance checks will be conducted to align with privacy regulations and ethical standards, preventing unauthorized access and misuse of sensitive information.
 To further mitigate ethical risks, we will prioritize user education. In addition to developing the app, we will create educational content to inform users about the importance of balanced health management. This will emphasize that the app serves as a supportive tool rather than a replacement for professional medical advice. Users will be encouraged to consult healthcare professionals and not rely solely on app-generated recommendations. This initiative will reduce the risk of misinformation and ensure users make well-informed health decisions.
 To maintain the security and effectiveness of our platform, cybersecurity experts will perform regular penetration testing to identify and address vulnerabilities in our data protection system. Moreover, we will continuously monitor technological advancements and update our software to enhance both security and functionality. These combined efforts will ensure that our platform remains ethical, secure, and beneficial to all stakeholders involved.
