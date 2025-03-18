@@ -76,8 +76,11 @@ Healthcare Providers | High | Mid | High | Low
 
 
 Patients: Patients have low financial risk, since they are not directly responsible for costs. However, they should be vigilant regarding high privacy risks due to the confidential nature of their health information. Conflicting interests pose a low risk for patients, since the prime interest of theirs is better health outcomes. Although, there is a high risk of rights violation if data abuse or bias inflicts harm.
+
 Doctors: Doctors are low on financial risk since they are not held financially accountable for AI/ Data errors. There is moderate privacy risk since violations of patient data can impact their practice. There is a low risk of conflicting interests since their initial loyalty remains patient care. However, there is moderate risk of rights violation in case AI erodes their professional space.
+
 Developers: Developers face moderate financial risk due to potential liability for system failures. Privacy risks for developers are low, as they do not directly manage patient data. There is a moderate risk of conflicting interests if profit motives clash with ethical standards. Lastly, the risk of rights violations is low, as their rights are not directly affected.
+
 Healthcare Providers: Healthcare professionals are at higher financial risk because potential lawsuits or loss of patient trust can have severe consequences. Privacy risk is in the middle because they are in charge of sensitive patient data. Conflicting interests present a high risk if profit motives come at the cost of patient welfare. There is a moderate risk of infringement of rights if AI systems compromise set standards of patient care. 
 
 Ethical Impacts/Issues:
