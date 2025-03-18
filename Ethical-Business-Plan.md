@@ -106,7 +106,6 @@ Medical Endorsement Strategy: We’ll experiment with a strategy to secure endor
 
 
 Risk Table:
-
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-862fb1a0-7fff-0306-45c2-c8c49aea4ec9"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:lower-roman;font-size:12pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: 72pt;" aria-level="3"></li></ol><div dir="ltr" style="margin-left:0pt;" align="left">
 Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk | Violation of Rights
 -- | -- | -- | -- | --
