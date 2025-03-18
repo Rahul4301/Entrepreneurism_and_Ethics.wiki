@@ -4,7 +4,8 @@
 
 
 ## 1.B. Long-Term Vision Statement 
-##1.B.1 Goals: The ultimate goal for the long term is the continued advancement of AI algorithms and machine learning models to enhance data security, minimize human error, and build greater patient trust in AI-driven health solutions. This will lead to more accurate and faster risk assessments for diabetes and related health conditions, as well as early detection of potential complications. With deeper AI integration, we aim to empower medical professionals to focus more on personalized patient care and preventive strategies, while reducing the burden of routine administrative and diagnostic tasks.
+## 1.B.1 Goals: 
+The ultimate goal for the long term is the continued advancement of AI algorithms and machine learning models to enhance data security, minimize human error, and build greater patient trust in AI-driven health solutions. This will lead to more accurate and faster risk assessments for diabetes and related health conditions, as well as early detection of potential complications. With deeper AI integration, we aim to empower medical professionals to focus more on personalized patient care and preventive strategies, while reducing the burden of routine administrative and diagnostic tasks.
 
 ## 1.B.2 Idea Origination: 
 Our company idea originated from a class project in the Computing & Responsibility course during our sophomore year, where one of our group members shared a personal story about a close family member being diagnosed with early-onset diabetes. This experience highlighted the importance of early detection and preventive care, inspiring us to explore how AI could help identify risk factors before it’s too late. Motivated by this real-life impact, we expanded on the project to develop Glucotrack—a solution aimed at using machine learning to assess diabetes risk, promote healthier lifestyle choices, and ultimately prevent the onset of the disease
