@@ -1,9 +1,13 @@
 # 1: Ethical Business Plan
 
-1A: Glucotrack is an AI-enabled organization formed with a vision to integrate intelligent technologies into diabetes prevention and care. Our objective is to automate the pre-diagnosis tasks, such as analyzing patient history, assessing risk factors like family history, insulin levels, and eating habits, and providing personalized feedback to patients. Long-term, we envision kiosks and AI-driven systems simplifying diabetes risk assessments, creating tailored food plans, and guiding patients toward healthier lifestyles, ultimately making early diagnosis and prevention more accessible and effective.
+1A: 
+Glucotrack 
 
 
 ## 1.B. Long-Term Vision Statement 
+Glucotrack is an AI-enabled organization formed with a vision to integrate intelligent technologies into diabetes prevention and care. Our objective is to automate the pre-diagnosis tasks, such as analyzing patient history, assessing risk factors like family history, insulin levels, and eating habits, and providing personalized feedback to patients. Long-term, we envision kiosks and AI-driven systems simplifying diabetes risk assessments, creating tailored food plans, and guiding patients toward healthier lifestyles, ultimately making early diagnosis and prevention more accessible and effective.
+
+
 ## 1.B.1 Goals: 
 The ultimate goal for the long term is the continued advancement of AI algorithms and machine learning models to enhance data security, minimize human error, and build greater patient trust in AI-driven health solutions. This will lead to more accurate and faster risk assessments for diabetes and related health conditions, as well as early detection of potential complications. With deeper AI integration, we aim to empower medical professionals to focus more on personalized patient care and preventive strategies, while reducing the burden of routine administrative and diagnostic tasks.
 
