@@ -57,12 +57,14 @@ Investors | Low | Low | Low | High
 
 ## **OKR 2: Improve User Engagement and Retention**
 
-### **1.C 2.1 Objective and Key results** 
+### **1.C 2.1 Objective and Key results:** 
 
 For GlucoTrack to succeed, it’s crucial that users don’t just download the app but also continue to use it regularly. Our objective will be to keep users engaged with the app and ensure they continue using it as part of their daily routine. We will focus on creating features that help users track their progress and make the app feel more personalized. Keeping users engaged will improve their health outcomes and help us build a community around GlucoTrack, leading to long-term success for us and them.
+
 Key Results:
 We want 70% of users to be active on the app every day. We’ll track this by looking at how often users open the app, how many log in each day, and surveys to improve the app. 
 We plan to develop new personalization features that will make the app feel unique to each user. These features could include custom diet recommendations or light/dark mode for the display. 
+
 ### **1.C 2.2 Metric(s) with Experimentation:**
 
 To achieve these goals, we’ll experiment with the following strategies:
