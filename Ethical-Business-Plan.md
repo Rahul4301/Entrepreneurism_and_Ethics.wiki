@@ -99,13 +99,13 @@ An ethical issue that could arise from this start up is the handling of patient�
 To address the ethical challenges of patient data privacy and informed consent, this safeguard would emphasize clarity, accessibility, and data protection. We will simplify consent forms using plain language and multiple languages. These will outline data collection, usage, and patient rights under relevant laws like GDPR, HIPAA, and the Federal Computer Fraud and Abuse Act. We will hire cyber security experts to build advanced encrypted systems that will provide security for data and transmission. We will also allow patients to easily change, revoke, or review their consent preferences at any time through the app or through helpline. 
 
 ## **OKR 3: Expand Partnerships with Healthcare Providers and Diabetes Organizations**
-Objective:
+### **1.C 3.1 Objective and Key results:**
 To make a real impact on diabetes prevention and management, GlucoTrack will partner with healthcare providers, such as hospitals, clinics, and doctors, as well as diabetes organizations. These partnerships will help promote the app to more people and ensure it aligns with the latest medical guidelines and best practices for managing diabetes. Over the next 3 to 5 years, our objective is to establish meaningful partnerships that will not only grow the app’s user base but also improve the credibility and effectiveness of the product.
 Key Results:
 Partner with 50 Healthcare Providers: By the end of Year 3, we aim to partner with at least 50 healthcare providers, such as clinics, hospitals, and individual doctors, to recommend the GlucoTrack app to their patients.
 Collaborate with 3 Diabetes Advocacy Organizations: By Year 3, we want to collaborate with at least three diabetes advocacy organizations. These partnerships will help us promote diabetes prevention and raise awareness about the app.
 Get Endorsement from 2 Leading Medical Experts: By Year 4, we want to receive endorsements from at least two leading medical experts in the field of diabetes care.
-Experiments:
+### 1.C 3.2 Metrics with Experiments:
 We will run the following experiments to build successful partnerships:
 Pilot Programs with Healthcare Providers: We’ll experiment with launching pilot programs in select healthcare facilities where patients are encouraged to use the app as part of their diabetes management plan.
 Joint Awareness Campaigns with Advocacy Groups: We will test joint awareness campaigns with diabetes organizations to see how well we can promote the app and raise awareness about diabetes prevention.
@@ -125,11 +125,11 @@ Advocacy Organizations | Low | Low | High | Low
 </div></b>
 
 
-Ethical Impacts/Issues:
+### **1.C 3.2 Ethical Impacts/Issues:**
 Conflicts of Interest: We must be careful to avoid any conflicts of interest when partnering with healthcare providers or organizations. We want to ensure the app’s primary goal is to help users manage their diabetes, not driven by financial incentives.
 Ensuring Accessibility: We need to make sure that the app is accessible to people from all socioeconomic backgrounds, especially when working with healthcare providers.
 Data Sharing with Healthcare Providers: We must ensure that any data shared with healthcare providers is secure and that users give their informed consent before their data is shared.
-Ethical Safeguards:
+### **1.C 3.3 Ethical Safeguards:**
 Establish Clear Boundaries for Partnerships: We will make sure that our partnerships with healthcare providers and organizations are transparent and ethical.
 Offer Financial Support for Low-Income Users: We will work with healthcare 
 providers to offer financial support or discounts to users who may have trouble affording the app.
