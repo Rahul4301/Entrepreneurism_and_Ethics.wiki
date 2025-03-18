@@ -66,7 +66,7 @@ Risk Table:
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-da04372a-7fff-b93e-9154-332dc7b5b890"><div dir="ltr" style="margin-left:0pt;" align="left">
 Stakeholders | Financial risk | Privacy Risk | Conflicting interest risk. | Violation of rights.
--- | -- | -- | -- | --
+-- | -- | -- | -- | -- 
 Patients | Low | High | Low | High
 Doctors | Low | Mid | Mid | Mid
 Developers | Mid | Low | Low | Low
