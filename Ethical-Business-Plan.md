@@ -62,7 +62,8 @@ We plan to develop new personalization features that will make the app feel uniq
 Metric(s) with Experimentation:
 To achieve these goals, we’ll experiment with the following strategies:
 We’ll experiment with adding gamified elements to the app, like earning rewards or badges for logging in everyday. This might motivate users to stay engaged and make using the app more fun. We’ll test different types of push notifications, such as reminders to log glucose levels or tips for staying healthy via SMS/ Email list. We’ll experiment with how often we send notifications and what kinds of messages get the best responses with surveys. We’ll also test different algorithms for personalizing the app’s advice. The goal is to make sure that the recommendations users receive feel like they were specifically designed for their unique needs.
-Risk Table:
+
+## **Risk Table:**
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-da04372a-7fff-b93e-9154-332dc7b5b890"><div dir="ltr" style="margin-left:0pt;" align="left">
 Stakeholders | Financial risk | Privacy Risk | Conflicting interest risk. | Violation of rights.
