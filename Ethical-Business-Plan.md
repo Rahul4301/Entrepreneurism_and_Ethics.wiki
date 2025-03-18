@@ -1,4 +1,4 @@
-# 1: Ethical Business Plan
+## 1: Ethical Business Plan
 
 1A: 
 Glucotrack 
