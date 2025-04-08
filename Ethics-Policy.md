@@ -14,3 +14,5 @@ Glucotrack is dedicated to the ethical use of AI in diabetes prevention and care
 **Accountability and Continuous Improvement:** Glucotrack embraces the evolving nature of AI technology and ethical standards. We will establish an independent ethics board to oversee our practices, review potential risks, and recommend improvements. Regular audits and feedback loops will ensure that we stay aligned with the latest best practices in AI ethics, continually refining our solutions to better serve patients and healthcare professionals.
 
 Our Ethics Policy reflects Glucotrack’s commitment to creating safe, transparent, and equitable AI solutions that prioritize patient well-being and uphold the highest ethical standards in healthcare.
+
+# 3.B. Board
