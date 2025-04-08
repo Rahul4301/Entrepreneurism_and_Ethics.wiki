@@ -8,8 +8,6 @@ The culture at Glucotrack is driven by a strong passion for improving the lives 
 
 # 2.C Summary
 
-**
-
 Empathy
 Innovation
 Accessibility
