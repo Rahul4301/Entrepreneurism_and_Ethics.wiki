@@ -1,6 +1,6 @@
 
 
-# 1A: 
+# 1A: Company Name 
 Glucotrack 
 
 
