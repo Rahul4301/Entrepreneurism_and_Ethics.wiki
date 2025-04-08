@@ -9,3 +9,16 @@
 [5] D. D. Farhud and S. Zokaei, "Ethical issues of artificial intelligence in medicine and healthcare," Iranian Journal of Public Health, vol. 50, no. 11, pp. i–v, Nov. 2021. [Online]. Available: https://pmc.ncbi.nlm.nih.gov/articles/PMC8826344/. [Accessed: Apr. 8, 2025].
 
 [6] I. Dankwa-Mullan, "Health equity and ethical considerations in using artificial intelligence in public health and medicine," Prev. Chronic Dis., vol. 21, pp. 240245, Aug. 22, 2024. [Online]. Available: https://www.cdc.gov/pcd/issues/2024/24_0245.htm. [Accessed: Apr. 8, 2025].
+
+[7] Andis Robeznieks, "Big majority of doctors see upsides to using health care AI," American Medical Association. [Online]. Available: https://www.ama-assn.org/practice-management/digital/big-majority-doctors-see-upsides-using-health-care-ai. [Accessed: March 10, 2025].
+
+[8] Shuroug A. Alowais, Sahar S. Alghamdi, et al., "Revolutionizing healthcare: the role of artificial intelligence in clinical practice," BMC Medical Education. [Online]. Available: https://bmcmededuc.biomedcentral.com/articles/10.1186/s12909-023-04698-z. [Accessed: March 11, 2025].
+
+[9] Yan Likarenko, "Gamification in Healthcare: Use Cases, Trends, and Challenges," UPtech Team. [Online]. Available: https://www.uptech.team/blog/gamification-in-healthcare. [Accessed: March 9, 2025].
+
+[10] US Department Of Justice, "Computer Fraud and Abuse Act," US Department Of Justice. [Online]. Available: https://www.justice.gov/jm/jm-9-48000-computer-fraud. [Accessed: March 9, 2025].
+
+[11] Lucy Haeran Koh, "In re: TikTok, Inc. Privacy Litigation," courtlistener.com. [Online]. Available: https://www.courtlistener.com/docket/16525504/in-re-tiktok-inc-privacy-litigation/. [Accessed: March 9, 2025].
+
+
+
