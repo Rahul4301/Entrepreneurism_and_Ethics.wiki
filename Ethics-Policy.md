@@ -1,6 +1,6 @@
 # 3.A. Core Items
 
-CORE ITEMS:
+## CORE ITEMS:
 Glucotrack is dedicated to the ethical use of AI in diabetes prevention and care. Our commitment to patient well-being, data security, fairness, and transparency guides every stage of development and deployment of our AI-driven solutions. The following core principles shape our Ethics Policy:
 
 **Patient Consent and Autonomy:** We prioritize patient rights by ensuring clear communication about how our AI systems function and the type of data collected. No personal health data will be used without explicit, informed consent. Patients will be fully aware of how their data is processed, stored, and used. They will also have the right to withdraw consent at any time, with access to tools that allow them to review, update, or request the deletion of their data.
@@ -17,7 +17,7 @@ Our Ethics Policy reflects Glucotrack’s commitment to creating safe, transpare
 
 # 3.B. Board
 
-BOARD:
+## BOARD:
 For Glucotrack, we have carefully selected three distinguished professionals to join our Ethics Board, each with unique expertise that will help us navigate the ethical challenges of AI in healthcare. Their experience in technology and healthcare will ensure that our AI solutions for diabetes prevention and care remain ethical, transparent, and effective.
 
 Dr. Regina Barzilay is a leading researcher in AI and healthcare and a professor at MIT. She is renowned for her work in AI applications for medical diagnostics, particularly in cancer detection. Her expertise in applying AI to improve healthcare outcomes makes her an ideal member for our Ethics Board. We selected Dr. Barzilay because of her extensive experience in developing AI models that support clinicians in making more accurate diagnoses, while also ensuring that these technologies adhere to ethical standards of fairness and patient privacy. Her deep understanding of the intersection between AI and healthcare will help Glucotrack maintain a focus on improving patient outcomes while upholding the highest ethical standards.
