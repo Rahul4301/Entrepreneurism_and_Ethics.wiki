@@ -22,3 +22,15 @@
 
 
 
+
+rahul sources:
+
+
+[1]B. Varkey, “Principles of clinical ethics and their application to practice,” Medical Principles and Practice, vol. 30, no. 1, pp. 17–28, 2021, doi: https://doi.org/10.1159/000509119. 
+
+[2]W. Lee, W. Zankl, and H. Chang, “An Ethical Approach to Data Privacy Protection,” ISACA, Dec. 24, 2016. 
+
+[3]S. Huang et al., “AI Technology panic—is AI Dependence Bad for Mental Health? A Cross-Lagged Panel Model and the Mediating Roles of Motivations for AI Use Among Adolescents,” Psychology Research and Behavior Management, vol. Volume 17, pp. 1087–1102, Mar. 2024, doi: https://doi.org/10.2147/prbm.s440889. 
+
+[4]S. Shead, “Google and DeepMind face lawsuit over deal with Britain’s National Health Service,” CNBC, Oct. 01, 2021. https://www.cnbc.com/2021/10/01/google-deepmind-face-lawsuit-over-data-deal-with-britains-nhs.html 
+
