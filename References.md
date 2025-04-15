@@ -26,4 +26,8 @@
 
 [14]S. Huang et al., “AI Technology panic—is AI Dependence Bad for Mental Health? A Cross-Lagged Panel Model and the Mediating Roles of Motivations for AI Use Among Adolescents,” Psychology Research and Behavior Management, vol. Volume 17, pp. 1087–1102, Mar. 2024, doi: https://doi.org/10.2147/prbm.s440889. 
  
+[15] U.S. Department of Health & Human Services, “HIPAA Online Tracking,” 2023. [Online]. Available: https://www.hhs.gov/.. [Accessed: Apr. 15, 2025].
 
+[16] G. M. Reaven, “Role of insulin resistance in human disease,” Diabetes, vol. 37, no. 12, pp. 1595–1607, 1988. [Online]. Available: https://pubmed.ncbi.nlm.nih.gov/.. [Accessed: Apr. 15, 2025].
+
+[17] S. Wang, A. Ding, and X. Zhang, “Artificial intelligence in healthcare: A systematic review and data-driven analysis,” BMC Medical Informatics and Decision Making, vol. 20, no. 299, 2020. [Online]. Available: https://bmcmedinformdecismak.biomedcentral.com/..
