@@ -119,7 +119,7 @@ To address the ethical challenges of patient data privacy and informed consent, 
 To make a real impact on diabetes prevention and management, GlucoTrack will partner with healthcare providers, such as hospitals, clinics, and doctors, as well as diabetes organizations. These partnerships will help promote the app to more people and ensure it aligns with the latest medical guidelines and best practices for managing diabetes. Over the next 3 to 5 years, our objective is to establish meaningful partnerships that will not only grow the app’s user base but also improve the credibility and effectiveness of the product.
 Key Results:
 Partner with 50 Healthcare Providers: By the end of Year 3, we aim to partner with at least 50 healthcare providers, such as clinics, hospitals, and individual doctors, to recommend the GlucoTrack app to their patients.
-Collaborate with 3 Diabetes Advocacy Organizations: By Year 3, we want to collaborate with at least three diabetes advocacy organizations. These partnerships will help us promote diabetes prevention and raise awareness about the app.
+Collaborate with 3 Diabetes Advocacy Organizations: By Year 3, we want to collaborate with at least three diabetes advocacy organizations. These partnerships will help us promote diabetes prevention and raise awareness about the app[16].
 Get Endorsement from 2 Leading Medical Experts: By Year 4, we want to receive endorsements from at least two leading medical experts in the field of diabetes care.
 ## 1.C 3.2 Metrics with Experiments:
 We will run the following experiments to build successful partnerships:
@@ -142,9 +142,9 @@ Advocacy Organizations | Low | Low | High | Low
 
 
 ## **1.C 3.2 Ethical Impacts/Issues:**
-Conflicts of Interest: We must be careful to avoid any conflicts of interest when partnering with healthcare providers or organizations. We want to ensure the app’s primary goal is to help users manage their diabetes, not driven by financial incentives.
-Ensuring Accessibility: We need to make sure that the app is accessible to people from all socioeconomic backgrounds, especially when working with healthcare providers.
-Data Sharing with Healthcare Providers: We must ensure that any data shared with healthcare providers is secure and that users give their informed consent before their data is shared.
+Conflicts of Interest: We must be careful to avoid any conflicts of interest when partnering with healthcare providers or organizations. We want to ensure the app’s primary goal is to help users manage their diabetes, not driven by financial incentives [17].
+Ensuring Accessibility: We need to make sure that the app is accessible to people from all socioeconomic backgrounds, especially when working with healthcare providers[16].
+Data Sharing with Healthcare Providers: We must ensure that any data shared with healthcare providers is secure and that users give their informed consent before their data is shared[15].
 ### **1.C 3.3 Ethical Safeguards:**
 Establish Clear Boundaries for Partnerships: We will make sure that our partnerships with healthcare providers and organizations are transparent and ethical.
 Offer Financial Support for Low-Income Users: We will work with healthcare 
