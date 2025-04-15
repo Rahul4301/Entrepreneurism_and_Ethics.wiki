@@ -78,16 +78,13 @@ Glucotrack will implement strong data privacy principles, AI fairness initiative
 
 ## **1.C 2.1 Objective and Key results:** 
 
-For GlucoTrack to succeed, it’s crucial that users don’t just download the app but also continue to use it regularly. Our objective will be to keep users engaged with the app and ensure they continue using it as part of their daily routine. We will focus on creating features that help users track their progress and make the app feel more personalized. Keeping users engaged will improve their health outcomes and help us build a community around GlucoTrack, leading to long-term success for us and them.
+For GlucoTrack to succeed, it’s crucial that users don’t just download the app but also continue to use it regularly. Our objective will be to keep users engaged with the app and ensure they continue using it as part of their daily routine. We will focus on creating features that help users track their progress and make the app feel more personalized [8]. Keeping users engaged will improve their health outcomes and help us build a community around GlucoTrack, leading to long-term success for us and them [8].
 
-Key Results:
-We want 70% of users to be active on the app every day. We’ll track this by looking at how often users open the app, how many log in each day, and surveys to improve the app. 
-We plan to develop new personalization features that will make the app feel unique to each user. These features could include custom diet recommendations or light/dark mode for the display. 
+Key Results: We want 70% of users to be active on the app every day. We’ll track this by looking at how often users open the app, how many log in each day, and surveys to improve the app. We plan to develop new personalization features that will make the app feel unique to each user. These features could include custom diet recommendations or light/dark mode for the display [8].
 
 ## **1.C 2.2 Metric(s) with Experimentation:**
 
-To achieve these goals, we’ll experiment with the following strategies:
-We’ll experiment with adding gamified elements to the app, like earning rewards or badges for logging in everyday. This might motivate users to stay engaged and make using the app more fun. We’ll test different types of push notifications, such as reminders to log glucose levels or tips for staying healthy via SMS/ Email list. We’ll experiment with how often we send notifications and what kinds of messages get the best responses with surveys. We’ll also test different algorithms for personalizing the app’s advice. The goal is to make sure that the recommendations users receive feel like they were specifically designed for their unique needs.
+To achieve these goals, we’ll experiment with the following strategies: We’ll experiment with adding gamified elements to the app, like earning rewards or badges for logging in everyday [9]. This might motivate users to stay engaged and make using the app more fun. We’ll test different types of push notifications, such as reminders to log glucose levels or tips for staying healthy via SMS/ Email list. We’ll experiment with how often we send notifications and what kinds of messages get the best responses with surveys. We’ll also test different algorithms for personalizing the app’s advice [8]. The goal is to make sure that the recommendations users receive feel like they were specifically designed for their unique needs [8].
 
 ## **Risk Table:**
 
