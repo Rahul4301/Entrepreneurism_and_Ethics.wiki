@@ -30,4 +30,11 @@
 
 [16] G. M. Reaven, “Role of insulin resistance in human disease,” Diabetes, vol. 37, no. 12, pp. 1595–1607, 1988. [Online]. Available: https://pubmed.ncbi.nlm.nih.gov/.. [Accessed: Apr. 15, 2025].
 
-[17] S. Wang, A. Ding, and X. Zhang, “Artificial intelligence in healthcare: A systematic review and data-driven analysis,” BMC Medical Informatics and Decision Making, vol. 20, no. 299, 2020. [Online]. Available: https://bmcmedinformdecismak.biomedcentral.com/..
+[17] S. Wang, A. Ding, and X. Zhang, “Artificial intelligence in healthcare: A systematic review and data-driven analysis,” BMC Medical Informatics and Decision Making, vol. 20, no. 299, 2020. [Online]. Available: https://bmcmedinformdecismak.biomedcentral.com/.
+
+[18]“Wendell Wallach,” Carnegiecouncil.org, 2024. https://www.carnegiecouncil.org/people/wendell-wallach
+
+[19]“Regina Barzilay | Professional Education,” Mit.edu, 2017. https://professional.mit.edu/programs/faculty-profiles/regina-barzilay
+‌
+‌[20]“Julie Kientz – Professor, University of Washington,” Washington.edu, 2022. https://faculty.washington.edu/jkientz/ (accessed Apr. 15, 2025).
+‌
