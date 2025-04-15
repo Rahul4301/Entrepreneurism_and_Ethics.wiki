@@ -36,5 +36,6 @@
 
 [19]“Regina Barzilay | Professional Education,” Mit.edu, 2017. https://professional.mit.edu/programs/faculty-profiles/regina-barzilay
 ‌
+
 ‌[20]“Julie Kientz – Professor, University of Washington,” Washington.edu, 2022. https://faculty.washington.edu/jkientz/ (accessed Apr. 15, 2025).
 ‌
